@@ -1,6 +1,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <uses-permission android:name="android.permission.INTERNET" />
-    <application android:label="Notes Reader" android:icon="@drawable/notes_icon" android:allowBackup="false"
+    <application android:label="SNote Reader" android:icon="@drawable/notes_icon" android:allowBackup="false"
         android:usesCleartextTraffic="false" android:theme="@style/NotesTheme">
         <activity android:name=".MainActivity" android:exported="true" android:launchMode="singleTop"
             android:configChanges="orientation|screenSize|keyboardHidden">

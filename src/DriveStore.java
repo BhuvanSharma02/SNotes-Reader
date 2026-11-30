@@ -90,7 +90,7 @@ final class DriveStore implements SyncStore {
         if (folderId != null) return folderId;
         folderId = findId("mimeType='" + FOLDER + "' and appProperties has { key='notesReaderFolder' and value='1' }");
         if (folderId.isEmpty()) {
-            JSONObject body = new JSONObject().put("name", "Notes Reader").put("mimeType", FOLDER)
+            JSONObject body = new JSONObject().put("name", "SNote Reader").put("mimeType", FOLDER)
                     .put("appProperties", new JSONObject().put("notesReaderFolder", "1"));
             folderId = checkedId(json("POST", FILES + "?fields=id", body).getString("id"));
         }
