@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; connect-src 'self'; img-src blob:; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Read note</title>
+<link rel="stylesheet" href="reader.css">
+<div class="controls">
+  <div class="pager">
+  <button id="previous" aria-label="Previous page" disabled>‹</button>
+  <output id="status" role="status">Opening note…</output>
+  <button id="next" aria-label="Next page" disabled>›</button>
+  </div>
+  <div class="settings">
+  <select id="layout" aria-label="Reading layout" disabled>
+    <option value="paged">Pages</option>
+    <option value="vertical">Vertical</option>
+  </select>
+  <select id="color" aria-label="Page theme" disabled>
+    <option value="auto">Original</option>
+    <option value="dark">Dark</option>
+    <option value="light">Light</option>
+  </select>
+  <select id="ink" aria-label="Pen thickness" disabled>
+    <option value="original">Original ink</option>
+    <option value="medium">Thicker ink</option>
+    <option value="bold">Bold ink</option>
+    <option value="full" selected>Full-width ink</option>
+  </select>
+  </div>
+</div>
+<main id="paged"><img id="page" alt="Note page" hidden></main>
+<main id="vertical" aria-label="Vertically scrolling pages" hidden></main>
+<script type="module" src="reader.js"></script>
